@@ -5,6 +5,8 @@ https://www.wpbeginner.com/wp-tutorials/how-to-create-custom-post-types-in-wordp
 https://wisdmlabs.com/blog/submit-custom-post-type-wordpress-front-end/
 https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/file
 
+https://wpshout.com/wordpress-submit-posts-from-frontend/
+
 https://www.w3schools.com/bootstrap/bootstrap_grid_system.asp
 https://getbootstrap.com/
 https://www.w3schools.com/bootstrap4/default.asp
