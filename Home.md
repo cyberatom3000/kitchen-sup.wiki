@@ -1,0 +1,11 @@
+Welcome to the kitchen-sup wiki!
+
+Resource links so far:
+https://www.wpbeginner.com/wp-tutorials/how-to-create-custom-post-types-in-wordpress/
+https://wisdmlabs.com/blog/submit-custom-post-type-wordpress-front-end/
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/file
+
+https://www.w3schools.com/bootstrap/bootstrap_grid_system.asp
+https://getbootstrap.com/
+https://www.w3schools.com/bootstrap4/default.asp
+https://www.wpbeginner.com/wp-tutorials/how-to-allow-users-to-submit-posts-to-your-wordpress-site/#:~:text=First%20you%20need%20to%20enable,button%20to%20store%20your%20changes.
