@@ -6,6 +6,7 @@ https://wisdmlabs.com/blog/submit-custom-post-type-wordpress-front-end/
 https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/file
 
 https://wpshout.com/wordpress-submit-posts-from-frontend/
+https://wpshout.com/use-custom-post-types-wordpress/
 
 https://www.w3schools.com/bootstrap/bootstrap_grid_system.asp
 https://getbootstrap.com/
