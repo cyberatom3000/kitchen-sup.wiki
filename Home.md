@@ -9,6 +9,7 @@ https://wpshout.com/wordpress-submit-posts-from-frontend/
 https://wpshout.com/use-custom-post-types-wordpress/
 https://wordpress.stackexchange.com/questions/72406/set-featured-image-front-frontend-form
 https://www.geeksforgeeks.org/php-_files-array-http-file-upload-variables/
+https://www.wpbeginner.com/wp-themes/create-custom-single-post-templates-for-specific-posts-or-sections-in-wordpress/
 
 
 
